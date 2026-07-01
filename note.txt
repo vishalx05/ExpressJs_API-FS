@@ -1,0 +1,17 @@
+API
+employee
+=================================
+1.register - POST
+2.fetch - GET
+3.upate - PUT/PATCH
+4.delete - DELETE
+
+endpoint
+    /employee
+
+HTTP method
+
+GET - req.query
+POST - req.body
+PUT - update (id,{salary:20000})  - param 
+DELETE -
